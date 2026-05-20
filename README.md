@@ -58,12 +58,15 @@
 ```bash
 # 以 SHA-256 为例
 sha256sum -c <package>.tar.gz.sha256
+```
 
 如发布了 GPG 签名：
 
+```bash
 gpg --verify <package>.tar.gz.asc <package>.tar.gz
+```
 
-3. 安装与使用
+### 3. 安装与使用
 
 每个 Release 的描述（Release Notes）中会包含：
 
@@ -75,33 +78,34 @@ gpg --verify <package>.tar.gz.asc <package>.tar.gz
 
 请优先阅读对应 Release 的说明。
 
-版本与兼容性
+## 版本与兼容性
 
-- 各产品独立版本号，遵循 Semantic Versioning (https://semver.org/)。
-- 兼容的 TimechoDB 版本会在每个 Release 的描述中显式标注（如 TimechoDB ≥ 2.0.7）。
-- 长期支持版本（LTS）与普通版本将通过 Release 标签后缀区分（如 -lts、-beta、-rc.1）。
+- 各产品独立版本号，遵循 [Semantic Versioning](https://semver.org/)。
+- 兼容的 TimechoDB 版本会在每个 Release 的描述中显式标注（如 `TimechoDB ≥ 2.0.7`）。
+- 长期支持版本（LTS）与普通版本将通过 Release 标签后缀区分（如 `-lts`、`-beta`、`-rc.1`）。
 
-反馈与支持
+## 反馈与支持
 
-- Bug 报告：请在 Issues (../../issues) 中提交，附上：
-  - 产品名与版本号
-  - TimechoDB 版本
-  - 操作系统与运行环境
-  - 复现步骤、期望行为、实际行为
-  - 必要的日志片段（请脱敏后再附）
-- 功能建议：欢迎在 Issues 中以 [Feature Request] 开头提交。
-- 商业支持：请通过官方渠道联系 Timecho 团队（联系方式待补充）。
+- **Bug 报告**：请在 [Issues](../../issues) 中提交，附上：
+    - 产品名与版本号
+    - TimechoDB 版本
+    - 操作系统与运行环境
+    - 复现步骤、期望行为、实际行为
+    - 必要的日志片段（请脱敏后再附）
+- **功能建议**：欢迎在 Issues 中以 `[Feature Request]` 开头提交。
+- **商业支持**：请通过邮件联系 Timecho 团队 <contact@timecho.com>。
 
-▎ 本仓库不接受源码 PR；如需贡献代码，请关注 TimechoDB / Apache IoTDB 主项目的贡献流程。
+> 本仓库不接受源码 PR；如需贡献代码，请关注 TimechoDB / Apache IoTDB 主项目的贡献流程。
 
-安全公告
+## 安全公告
 
-如果你发现安全相关问题，请 不要 在公开 Issue 中描述细节，请通过邮件联系维护者（邮箱待补充）。我们会在确认后通过 Release Notes 与安全公告同步修复信息。
+如果你发现安全相关问题，请 **不要** 在公开 Issue 中描述细节，请发送邮件至 <contact@timecho.com>。我们会在确认后通过 Release Notes 与安全公告同步修复信息。
 
-License
+## License
 
-本仓库及所有通过 Releases 分发的产物均采用 Apache License 2.0 (./LICENSE) 协议授权。
+本仓库及所有通过 Releases 分发的产物均采用 [Apache License 2.0](./LICENSE) 协议授权。
 
+```
 Copyright 2026 Timecho.
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -115,3 +119,10 @@ distributed under the License is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
+```
+
+每个 Release 包内部会同时包含 `LICENSE` 与 `NOTICE` 文件；如使用了第三方依赖，对应的开源声明会一并附在 `THIRD-PARTY-NOTICES` 文件中。
+
+## 致谢
+
+本项目相关产品基于并致敬 [Apache IoTDB](https://github.com/apache/iotdb) 社区的工作，感谢所有贡献者。
